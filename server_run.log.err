@@ -1,0 +1,6 @@
+INFO:     Started server process [131212]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8128 (Press CTRL+C to quit)
+INFO:     100.124.139.33:0 - "WebSocket /relay" [accepted]
+INFO:     connection open
